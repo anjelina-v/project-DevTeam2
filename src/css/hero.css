@@ -58,17 +58,25 @@
   .hero {
     padding: 64px 32px;
   }
+
   .hero-wrapper {
     display: flex;
     gap: 80px;
     margin-bottom: 40px;
   }
+
+  .hero-title {
+    width: 312px;
+  }
+
   .hero-desc {
     width: 312px;
   }
+
   .btn {
     padding: 11px 0px;
   }
+
   .btn-wrapper {
     width: 143px;
   }
