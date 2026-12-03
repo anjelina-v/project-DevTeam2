@@ -40,13 +40,12 @@ img {
 
 /* Styles for Mobile devices */
 section {
-  padding: 64px 0;
+  padding: 64px 20px;
 }
 
 .container {
   max-width: 375px;
   margin: 0 auto;
-  padding: 0 20px;
 }
 
 .section-title {
@@ -58,11 +57,16 @@ section {
   .container {
     max-width: 768px;
   }
+
+  section {
+    padding-left: 32px;
+    padding-right: 32px;
+  }
 }
 /* Styles for Desktop devices */
 @media only screen and (min-width: 1440px) {
   section {
-    padding: 112px 0;
+    padding: 112px 64px;
   }
 
   .container {
