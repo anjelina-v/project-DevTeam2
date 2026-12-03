@@ -41,6 +41,9 @@
   color: #fff;
 
   text-decoration: none;
+
+  transition: 300ms ease-out;
+  transition-property: background-color, color;
 }
 
 .btn:hover,
