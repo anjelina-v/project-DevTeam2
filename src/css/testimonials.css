@@ -1,0 +1,52 @@
+.testimonials .container {
+  padding-bottom: 32px;
+}
+
+.testimonials-title {
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.testimonials-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.testimonials-item {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 100%;
+  padding: 32px;
+
+  border: 1px solid #000;
+}
+
+.testimonials-text {
+  margin-bottom: 24px;
+}
+
+.testimonials-author {
+  font-weight: 600;
+}
+
+@media only screen and (min-width: 768px) {
+  .testimonials .container {
+    padding-bottom: 0;
+  }
+
+  .testimonials-list {
+    gap: 32px;
+  }
+
+  .testimonials-item {
+    width: calc((100% - 32px) / 2);
+  }
+}
+
+@media only screen and (min-width: 1440px) {
+  .testimonials-text {
+    font-size: 18px;
+  }
+}
