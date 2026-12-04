@@ -38,6 +38,7 @@
     flex-shrink: 0;
   }
   .manifesto-description {
+    margin-bottom: 0;
     font-size: 18px;
   }
   .manifesto-item-title {
