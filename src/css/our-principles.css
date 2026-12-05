@@ -1,0 +1,44 @@
+
+/* Our Principles */
+
+.our-principles .section-title {
+  margin-bottom: 40px;
+}
+
+.principles-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+.principles-item {
+  padding: 24px;
+  border: 1px solid #000;
+  border-radius: 8px;
+}
+
+.principles-item h3 {
+  margin-bottom: 16px;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.principles-item p {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+/* Tablet */
+@media only screen and (min-width: 768px) {
+  .principles-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Desktop */
+@media only screen and (min-width: 1440px) {
+  .principles-list {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
