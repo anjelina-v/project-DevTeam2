@@ -1,8 +1,5 @@
-.contacts-form {
-  padding: 64px 20px;
-}
-
-.text-invalid {
+.text-invalid-name,
+.text-invalid-email {
   font-size: 12px;
 
   color: #c40000;
@@ -11,7 +8,6 @@
 }
 
 .form-title {
-  margin-top: 40px;
   margin-bottom: 24px;
 }
 
@@ -40,8 +36,7 @@
   font-size: 16px;
   line-height: 1.5;
   color: #000;
-  width: 309px;
-  max-width: 100%;
+  width: 100%;
   border: 1px solid #000;
   padding: 12px;
 
@@ -59,11 +54,11 @@
   color: rgba(0, 0, 0, 0.6);
 }
 
-.form-input.name:not(:placeholder-shown):invalid ~ .text-invalid {
+.form-input.name:not(:placeholder-shown):invalid ~ .text-invalid-name {
   display: block;
 }
 
-.form-input.email:not(:placeholder-shown):invalid ~ .text-invalid {
+.form-input.email:not(:placeholder-shown):invalid ~ .text-invalid-email {
   display: block;
 }
 
@@ -86,8 +81,7 @@
 
   border: 1px solid #000;
   padding: 12px;
-  width: 310px;
-  max-width: 100%;
+  width: 100%;
   height: 180px;
   outline: none;
 
@@ -105,19 +99,30 @@
   color: rgba(0, 0, 0, 0.6);
 }
 
-.btn.btn-form {
+.btn-form {
   font-family: 'Roboto', sans-serif;
   font-weight: 400;
   font-size: 16px;
   line-height: 1.5;
   color: #fff;
-
+  border: 1px solid #000;
+  background-color: #000;
   padding: 12px;
-  width: 335px;
-  max-width: 100%;
+  width: 100%;
+
   margin-bottom: 40px;
 
+  display: block;
+  text-align: center;
   text-decoration: none;
+
+  transition: 300ms ease-out;
+  transition-property: background-color, color;
+}
+
+.btn-form:active {
+  background-color: #aaa;
+  color: #000;
 }
 
 .btn-form:hover,
@@ -127,15 +132,12 @@
 }
 
 .form-img {
-  width: 335px;
-  max-width: 100%;
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
 }
 
 @media only screen and (min-width: 768px) {
-  .contacts-form {
-    padding: 64px 32px;
-  }
-
   .form-title {
     font-family: 'Roboto', sans-serif;
     font-weight: 700;
@@ -144,29 +146,17 @@
     color: #000;
   }
 
-  .form-input {
-    width: 662px;
-  }
-
-  .form-comment {
-    width: 662px;
-  }
-
-  .btn.btn-form {
-    width: 209px;
+  .btn-form {
+    width: auto;
     padding: 12px 24px;
   }
 
-  .form-img {
+  .form-img-wrapper {
     width: 704px;
   }
 }
 
 @media only screen and (min-width: 1440px) {
-  .contacts-form {
-    padding: 112px 64px;
-  }
-
   .form-title {
     font-size: 48px;
   }
@@ -183,14 +173,6 @@
     margin-bottom: 32px;
   }
 
-  .form-input {
-    width: 590px;
-  }
-
-  .form-comment {
-    width: 590px;
-  }
-
   .form-container {
     display: flex;
     gap: 80px;
@@ -198,9 +180,5 @@
 
   .btn.btn-form {
     margin-bottom: 0;
-  }
-
-  .form-img {
-    height: stretch;
   }
 }
