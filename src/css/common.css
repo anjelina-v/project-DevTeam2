@@ -3,6 +3,8 @@ body {
   font-family: 'Roboto', sans-serif;
   line-height: 1.5;
   color: #000;
+  font-size: 16px;
+  background-color: #fff;
 }
 
 h1,
@@ -40,13 +42,12 @@ img {
 
 /* Styles for Mobile devices */
 section {
-  padding: 64px 0;
+  padding: 64px 20px;
 }
 
 .container {
-  max-width: 375px;
+  max-width: 335px;
   margin: 0 auto;
-  padding: 0 20px;
 }
 
 .section-title {
@@ -56,17 +57,22 @@ section {
 /* Styles for Tablet devices */
 @media only screen and (min-width: 768px) {
   .container {
-    max-width: 768px;
+    max-width: 704px;
+  }
+
+  section {
+    padding-left: 32px;
+    padding-right: 32px;
   }
 }
 /* Styles for Desktop devices */
 @media only screen and (min-width: 1440px) {
   section {
-    padding: 112px 0;
+    padding: 112px 64px;
   }
 
   .container {
-    max-width: 1440px;
+    max-width: 1312px;
   }
 
   .section-title {
