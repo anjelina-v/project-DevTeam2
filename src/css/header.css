@@ -2,8 +2,8 @@
   background-color: #ffffff;
   padding-right: 16px;
   padding-left: 16px;
-  
-  margin:  0 auto;
+
+  margin: 0 auto;
 }
 
 .header .container {
@@ -57,10 +57,37 @@
 }
 
 .btn-header:hover,
-.btn-header:focus, 
-.btn-header:active {
+.btn-header:focus {
   background-color: #ffffff;
   color: #000000;
+    
+}
+
+.btn-header:active {
+  background-color: #aaaaaa;
+  color: #000000;
+}
+
+.nav-item a {
+  display: block;
+  padding: 0 4px;
+  border: 1px solid transparent;
+  background-color: transparent;
+
+  transition:
+    background-color 300ms ease-out,
+    border-color 300ms ease-out;
+}
+
+.nav-item a:hover,
+.nav-item a:focus {
+  border-color: #000000;
+  background-color: #ffffff;
+}
+
+.nav-item a:active {
+  border-color: #000000;
+  background-color: #eeeeee;
 }
 
 .header-logo a {

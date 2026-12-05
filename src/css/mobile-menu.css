@@ -50,6 +50,10 @@
 
   border: 1px solid #000000;
   background-color: #ffffff;
+  transition:
+    background-color 300ms ease-out,
+    color 300ms ease-out,
+    border-color 300ms ease-out;
 }
 
 .mobile-nav-list {
@@ -88,6 +92,20 @@
 
 .mobile-menu .tablet-btn {
   display: none;
+}
+
+.burger-menu:hover,
+.burger-menu:focus,
+.mobile-close:hover,
+.mobile-close:focus {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+.burger-menu:active,
+.mobile-close:active {
+ background-color: #aaaaaa;
+  color: #000000;
 }
 
 @media screen and (min-width: 768px) {
