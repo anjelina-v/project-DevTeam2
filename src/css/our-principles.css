@@ -23,11 +23,17 @@
   font-size: 18px;
   line-height: 1.4;
 }
+.principles-ill {
+  object-fit: cover;
+}
 
 @media only screen and (min-width: 768px) {
   .principles-list {
     flex-direction: row;
     gap: 24px;
+  }
+  .principles-item {
+    width: calc((100% - 24px) / 2);
   }
   .principles-ill {
     height: 751px;
