@@ -104,7 +104,7 @@
 
 .burger-menu:active,
 .mobile-close:active {
- background-color: #aaaaaa;
+  background-color: #aaaaaa;
   color: #000000;
 }
 
@@ -115,6 +115,10 @@
 
   .mobile-menu .mobile-btn {
     display: none;
+  }
+
+  .mobile-container {
+    padding: 16px 32px;
   }
 }
 
