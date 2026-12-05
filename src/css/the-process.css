@@ -45,6 +45,17 @@ padding-bottom: 0;
   gap: 16px;
 }
 
+.process-item:not(:last-child) .process-number-wrapper::after {
+  content: "";
+  position: absolute;
+  top: calc(100% + 16px);
+  left: 50%;
+  width: 2px;
+  height: 100px;
+  transform: translateX(-50%);
+  background-color: currentColor;
+}
+
 .process-number {
   margin: 0;
 
@@ -53,11 +64,11 @@ padding-bottom: 0;
   line-height: 1.2;
 }
 
-.process-divider {
+/* .process-divider {
   width: 2px;
   height: 100px;
   background: currentColor;
-}
+} */
 
 .process-subtitle {
 margin-top: 0;
