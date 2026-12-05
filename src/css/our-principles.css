@@ -1,0 +1,57 @@
+.principles-left {
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+.principles-title {
+  margin-bottom: 24px;
+}
+
+.principles-description {
+  margin-bottom: 32px;
+}
+.principles-list {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+
+.principles-item-title {
+  margin-bottom: 16px;
+  font-size: 18px;
+  line-height: 1.4;
+}
+
+@media only screen and (min-width: 768px) {
+  .principles-list {
+    flex-direction: row;
+    gap: 24px;
+  }
+  .principles-ill {
+    height: 751px;
+    width: 100%;
+  }
+}
+
+@media only screen and (min-width: 1440px) {
+  .principles-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 80px;
+  }
+  .principles-left {
+    margin-bottom: 0;
+  }
+  .principles-description {
+    font-size: 18px;
+  }
+  .principles-item-title {
+    font-size: 20px;
+  }
+  .principles-ill {
+    height: 657px;
+    width: 100%;
+  }
+}
