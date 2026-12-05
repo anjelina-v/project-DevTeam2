@@ -6,15 +6,15 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 80px;
+}
+
+.our-works .section-title {
+    margin-bottom: 24px;
 }
 
 .our-works-text {
-    font-family: "Roboto", sans-serif;
-    font-weight: 400;
-    line-height: 1.5;
     text-align: center;
-    margin: 0 auto;
+    margin: 0 auto 40px;
 }
 
 .our-works-list {
@@ -56,12 +56,16 @@
 }
 
 @media only screen and (min-width: 1440px) {
+    .our-works-text {
+        max-width: 768px;
+    }
+
     .our-works .container {
         gap: 80px;
     }
 
     .our-works .section-title {
-        max-width: 768px
+        max-width: 768px;
     }
 
     .our-works-list {
