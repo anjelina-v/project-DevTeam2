@@ -1,3 +1,7 @@
+.hero-wrapper {
+  margin-bottom: 40px;
+}
+
 .hero-title {
   margin-bottom: 24px;
 
@@ -15,7 +19,6 @@
 .btn-wrapper {
   width: 100%;
   max-width: 375px;
-  margin-bottom: 40px;
 }
 
 .btn {
@@ -47,7 +50,6 @@
   .hero-wrapper {
     display: flex;
     gap: 80px;
-    margin-bottom: 40px;
   }
 
   .hero-title {
