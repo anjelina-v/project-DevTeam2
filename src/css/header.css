@@ -1,6 +1,6 @@
 .header {
   background-color: #ffffff;
-  padding: 16px 20px;
+  
   margin: 0 auto;
 }
 
@@ -65,9 +65,9 @@
   color: #000000;
 }
 
-.nav-item a {
+.header .nav-item a {
   display: block;
-  padding: 0 4px;
+  padding: 16px 4px;
   border: 1px solid transparent;
   background-color: transparent;
 
@@ -76,17 +76,16 @@
     border-color 300ms ease-out;
 }
 
-.nav-item a:hover,
-.nav-item a:focus {
+.header .nav-item a:hover,
+.header .nav-item a:focus {
   border-color: #000000;
   background-color: #ffffff;
 }
 
-.nav-item a:active {
+.header .nav-item a:active {
   border-color: #000000;
   background-color: #eeeeee;
 }
-
 .header-logo a {
   display: flex;
   align-items: center;
@@ -98,19 +97,29 @@
   background-color: #ffffff;
 }
 
-.nav-item {
-  font-weight: 400;
-  line-height: 150%;
-  letter-spacing: 0em;
+.nav-links{
+  display: flex;
+  align-items: center;
+}
+
+.burger-svg,
+.burger-close {
+  display: block;
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  fill: currentColor;
+}
+
+.header .header-logo a {
+  padding: 16px 0;
 }
 
 @media screen and (min-width: 768px) {
   .btn-header {
     display: inline-flex;
   }
-  .header {
-    padding: 16px 32px;
-  }
+  
 
   .header-menu,
   .mobile-header-actions {
@@ -123,13 +132,14 @@
     display: flex;
   }
 
-  .burger-menu {
-    display: none;
-  }
+  .header .burger-menu {
+  display: none;
+}
+  .header .header-logo a {
+  padding: 0;
+}
 
-  .header {
-    padding: 16px 64px;
-  }
+  
 
   .header-menu {
     gap: 32px;

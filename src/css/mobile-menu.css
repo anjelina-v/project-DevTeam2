@@ -18,16 +18,17 @@
   visibility: visible;
   pointer-events: auto;
 }
-
 .mobile-container {
   display: flex;
   flex-direction: column;
   height: 100%;
+  width: 100%;
   padding: 16px 20px;
   overflow-y: auto;
-  max-width: 768px;
+  max-width: 375px;
   margin: 0 auto;
 }
+
 
 .mobile-header {
   display: flex;
@@ -108,16 +109,22 @@
   color: #000000;
 }
 
+
+
 @media screen and (min-width: 768px) {
   .mobile-menu .tablet-btn {
     display: inline-flex;
   }
+  .mobile-header-actions {
+  gap: 16px;
+}
 
   .mobile-menu .mobile-btn {
     display: none;
   }
 
-  .mobile-container {
+   .mobile-container {
+    max-width: 768px;
     padding: 16px 32px;
   }
 }
