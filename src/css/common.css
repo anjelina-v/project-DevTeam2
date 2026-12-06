@@ -7,6 +7,10 @@ body {
   background-color: #fff;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 h1,
 h2,
 h3,
@@ -42,11 +46,12 @@ img {
 
 /* Styles for Mobile devices */
 section {
-  padding: 64px 20px;
+  padding: 64px 0;
 }
 
 .container {
-  max-width: 335px;
+  max-width: 375px;
+  padding: 0 20px;
   margin: 0 auto;
 }
 
@@ -57,22 +62,19 @@ section {
 /* Styles for Tablet devices */
 @media only screen and (min-width: 768px) {
   .container {
-    max-width: 704px;
-  }
-
-  section {
-    padding-left: 32px;
-    padding-right: 32px;
+    max-width: 768px;
+    padding: 0 32px;
   }
 }
 /* Styles for Desktop devices */
 @media only screen and (min-width: 1440px) {
   section {
-    padding: 112px 64px;
+    padding: 112px 0;
   }
 
   .container {
-    max-width: 1312px;
+    max-width: 1440px;
+    padding: 0 64px;
   }
 
   .section-title {
