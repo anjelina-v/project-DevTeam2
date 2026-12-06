@@ -1,10 +1,10 @@
+.manifesto-left {
+  margin-bottom: 80px;
+}
 .manifesto-title {
   margin-bottom: 24px;
 }
 
-.manifesto-description {
-  margin-bottom: 80px;
-}
 .manifesto-list {
   display: flex;
   flex-wrap: wrap;
@@ -36,9 +36,9 @@
   }
   .manifesto-left {
     flex-shrink: 0;
+    margin-bottom: 0;
   }
   .manifesto-description {
-    margin-bottom: 0;
     font-size: 18px;
   }
   .manifesto-item-title {
