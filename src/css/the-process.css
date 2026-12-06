@@ -1,15 +1,15 @@
-.process-title {
+.process-content {
   margin-bottom: 48px;
 }
 
 .process-item {
   display: flex;
   gap: 24px;
-  padding-bottom: 24px;
+  margin-bottom: 24px;
 }
 
 .process-item:last-child {
-  padding-bottom: 0;
+  margin-bottom: 0;
 }
 
 .process-number-wrapper {
@@ -56,6 +56,7 @@
 
   .process-content {
     width: 151px;
+    margin-bottom: 0;
     flex-shrink: 0;
   }
 
