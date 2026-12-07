@@ -1,6 +1,6 @@
 /* Mobile (375px+) */
 .footer {
-  padding: 48px 20px;
+  padding: 48px 0;
   color: #000000;
   background-color: #ffffff;
 }
@@ -95,11 +95,6 @@
 
 /* Tablet (768px+) */
 @media only screen and (min-width: 768px) {
-  .footer {
-    padding-left: 32px;
-    padding-right: 32px;
-  }
-
   .footer-nav-list {
     flex-direction: row;
   }
@@ -117,7 +112,7 @@
 /* Desktop (1440px+) */
 @media only screen and (min-width: 1440px) {
   .footer {
-    padding: 64px;
+    padding: 80px 0;
   }
 
   .footer-top {
